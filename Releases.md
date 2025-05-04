@@ -1,5 +1,6 @@
-**Linux Release (OpenJDK 24) 1.0.0:**
-- [QuestBoard.zip](https://github.com/user-attachments/files/20006726/QuestBoard.zip)
+**Linux Release 1.0.0:**
+- [Quest-Board-1.0.0.zip](https://github.com/user-attachments/files/20025506/Quest-Board-1.0.0.zip)
 
-**Windows Release (Java JDK24) 1.0.0:**
-- [Quest_Board-1.0-SNAPSHOT.zip](https://github.com/user-attachments/files/20007433/Quest_Board-1.0-SNAPSHOT.zip)
+
+**Windows Release 1.0.0:**
+- TBD
